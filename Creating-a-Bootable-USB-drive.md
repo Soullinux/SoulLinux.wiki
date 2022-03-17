@@ -7,9 +7,10 @@
 
 # Microsoft Windows
 We recommend using one of these apps on windows to create a bootable USB.
-* Rufus website: https://rufus.ie/en/
-* Balena Etcher: https://www.balena.io/etcher/
-These both are tested by us and are fast and efficient at making bootable USBs.
+1. Rufus: https://rufus.ie/en/
+2. Balena Etcher: https://www.balena.io/etcher/
+3. usbimager: https://bztsrc.gitlab.io/usbimager/
+* These are tested by us and are fast and efficient at making bootable USBs.
 # Apple Mac OS
 
 # Linux
