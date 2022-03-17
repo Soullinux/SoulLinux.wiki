@@ -38,13 +38,16 @@ This step requires you to choose an editor of your choice to edit some files dur
    operating system. The portable subset of the behavior of vi and programs 
    based on it, and the ex-editor language supported within these programs, 
    is described by the Single Unix Specification and POSIX.
+
  - vim
    Vim is a free and open-source, screen-based text editor program. It is an 
    improved clone of Bill Joy's vi. Vim's author, Bram Moolenaar, derived 
    Vim from a port of the Stevie editor for Amiga and released a version to 
    the public in 1991.
    Source code: https://github.com/vim/vim
-   ![image](uploads/eb4bbaa74bcfab60a9d0dd5f88b505b3/image.png)
+   
+![image](https://user-images.githubusercontent.com/101781981/158743400-020d1c13-1632-4f42-97cf-6c015bea4a84.png)
+
  - nano
    GNU nano is a text editor for Unix-like computing systems or operating 
    environments using a command-line interface. It emulates the Pico text 
