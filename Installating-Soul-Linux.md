@@ -26,7 +26,8 @@ If you don't find your desired language in the list given above please email us 
 
 # Configuring and Setting up the system clock
 This part of the installer requires you to configure the clock and choose your timezone. Some examples of timezones are GMT, IST, etc. This is not a step that is too important but could be useful. This part is also optional bit complicated if you are not using the installer. The installer makes this process a walk in the park, you just need to select your continent and a city, state, or district closet to the place you are currently situated at. The installer will do the rest of the job running a config script, which is also open source. If you are using the GUI installer you will be presented with a world map from where you can choose your location. The world map should look like this:
-![image](uploads/a86b02de5e7caeae93d60f237cbccad1/image.png)
+![image](https://user-images.githubusercontent.com/101781981/158743249-1bee1550-05de-4994-b481-c4c0c75b8ef5.png)
+
 We recommend using the GUI installer if you are a beginner or someone with less experience with Linux, as the GUI installer is easy to use and it is also straightforward forward which is suitable for newbies. The timezone you choose here will be used in the system clock once the installation has finished and you have rebooted in your new installation of Soul Linux. You can skip this process if you want to as this is not too important and is needed only if you want to use the system clock given in Soul Linux. The timezone is stored in the /etc/localtime file and can be edited whenever you want after the installation. In order to do this, you will need to know the location of the timezone where you fall into, for Example, Africa/Kampa; Asia/Kolkata, etc. You can look up this on the internet.
 
 # Choosing an editor for the installation
